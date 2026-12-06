@@ -31,8 +31,8 @@
 ### Installation
 
 #### Firefox
-- **From Firefox Add-ons (AMO)**: *(Add your AMO link here once approved)*
-- **Or load temporarily from source**:
+
+- **Load temporarily from source**:
   1. Download or clone this repository.
   2. Open Firefox and navigate to `about:debugging#/runtime/this-firefox`.
   3. Click **Load Temporary Add-on...** and select `manifest.json`.
