@@ -5,7 +5,8 @@
 <h1 align="center">Member Emoji Downloader for YouTube</h1>
 
 <p align="center">
-  Browser extension (Manifest V3) for <b>Firefox</b>, <b>Chrome</b>, <b>Edge</b>, <b>Brave</b>, and <b>Cốc Cốc</b> to scan, upscale to <b>512×512</b>, and download YouTube channel membership badges &amp; custom emojis into per-channel folders.
+  Browser extension (Manifest V3) for <b>Firefox</b>, <b>Chrome</b>, <b>Edge</b>, <b>Brave</b>, and <b>Cốc Cốc</b> to scan, upscale to <b>512×512</b>, and download YouTube channel membership badges &amp; custom emojis into per-channel folders.<br>
+  <i>Extension trình duyệt (Firefox &amp; Chrome) tự động quét, nâng lên 512px và tải xuống huy hiệu &amp; emoji hội viên YouTube theo từng thư mục kênh.</i>
 </p>
 
 <p align="center">
