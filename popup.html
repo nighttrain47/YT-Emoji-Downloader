@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 340px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #181818;
+      color: #f1f1f1;
+      margin: 0;
+      padding: 12px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #333;
+      padding-bottom: 8px;
+    }
+    h3 {
+      margin: 0;
+      font-size: 14px;
+    }
+    button {
+      background: #3ea6ff;
+      color: #0f0f0f;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-weight: 600;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #65b8ff;
+    }
+    button:disabled {
+      background: #444;
+      color: #888;
+      cursor: not-allowed;
+    }
+    #status {
+      font-size: 12px;
+      color: #aaa;
+      margin-bottom: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      max-height: 320px;
+      overflow-y: auto;
+    }
+    .item {
+      background: #272727;
+      border-radius: 8px;
+      padding: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .item img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+    .item button {
+      width: 100%;
+      padding: 4px;
+      font-size: 11px;
+      background: #383838;
+      color: #fff;
+    }
+    .item button:hover {
+      background: #505050;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h3>Emoji Hội Viên (512px)</h3>
+    <button id="downloadAllBtn" disabled>Tải tất cả</button>
+  </div>
+  <div id="status">Đang quét trang...</div>
+  <div class="grid" id="emojiGrid"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
